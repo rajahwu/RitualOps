@@ -1,0 +1,57 @@
+# Ignore system / home clutter
+.bash_history
+.bashrc
+.profile
+.python_history
+.lesshst
+.viminfo
+.wget-hsts
+
+# Editors & environments
+.vscode/
+.vscode-server/
+.vscode-remote-containers/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+.env
+
+# Node / JS
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# AI internal metadata
+.claude/
+.claude.json
+.claude.json.backup
+.gemini/
+
+# Logs
+*.log
+
+# OS/user dirs
+.cache/
+.local/
+
+# RitualOps internal notes
+.DS_Store
+
+# ---------------------------------------
+# Ignore everything by default
+# ---------------------------------------
+*
+
+# ---------------------------------------
+# EXCEPTIONS (whitelist these folders/files)
+# ---------------------------------------
+!AGENT_SPECS/
+!TOOLS/
+!DOCS/
+!README.md
+!.gitignore
